@@ -1,0 +1,3 @@
+recursive-include hkopenai *.py
+include README.md
+include LICENSE
